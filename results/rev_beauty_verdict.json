@@ -1,0 +1,26 @@
+{
+  "backbones": 4,
+  "counts_CI_above_0": {
+    "H-MC5": 4,
+    "H-L": 4,
+    "H-P2": 4,
+    "HT-MC5": 4,
+    "HTf-MC5": 4
+  },
+  "confirmed": true,
+  "median_rho": {
+    "H": 0.8139,
+    "L": 0.809,
+    "MC5": 0.7341,
+    "P2": 0.7894,
+    "S2": 0.5237,
+    "HT": 0.7831,
+    "HT_fixed": 0.783
+  },
+  "median_dis10_by_backbone": {
+    "SASRec": 0.8875,
+    "GRU4Rec": 0.9181,
+    "DAE": 0.9267,
+    "BERT4Rec": 0.9317
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "R2_partitions": {
+    "A": {
+      "pairs": 20,
+      "median_rho[H]": 0.7829,
+      "median_rho[L]": 0.737,
+      "median_rho[MC5]": 0.6844,
+      "median_rho[P2]": 0.7094,
+      "median_rho[HT]": 0.767,
+      "median_rho[LT]": 0.7033,
+      "median_rho[MHT]": 0.6119,
+      "median_rho[MH]": 0.6216,
+      "median_rho[S2]": 0.5439,
+      "pairs_CI_above_0[H-MC5]": 20,
+      "pairs_CI_above_0[H-L]": 20,
+      "pairs_CI_above_0[H-P2]": 20,
+      "pairs_CI_above_0[HT-MC5]": 18
+    },
+    "B": {
+      "pairs": 20,
+      "median_rho[H]": 0.7758,
+      "median_rho[L]": 0.7366,
+      "median_rho[MC5]": 0.6913,
+      "median_rho[P2]": 0.7122,
+      "median_rho[HT]": 0.7594,
+      "median_rho[LT]": 0.684,
+      "median_rho[MHT]": 0.5862,
+      "median_rho[MH]": 0.6153,
+      "median_rho[S2]": 0.5366,
+      "pairs_CI_above_0[H-MC5]": 20,
+      "pairs_CI_above_0[H-L]": 20,
+      "pairs_CI_above_0[H-P2]": 20,
+      "pairs_CI_above_0[HT-MC5]": 19,
+      "pairs_CI_above_0[HT-MHT]": 20,
+      "pairs_CI_above_0[HT-LT]": 20
+    },
+    "C": {
+      "pairs": 20,
+      "median_rho[H]": 0.7778,
+      "median_rho[L]": 0.7332,
+      "median_rho[MC5]": 0.6771,
+      "median_rho[P2]": 0.6975,
+      "median_rho[HT]": 0.7628,
+      "median_rho[LT]": 0.6931,
+      "median_rho[MHT]": 0.6035,
+      "median_rho[MH]": 0.6231,
+      "median_rho[S2]": 0.5366,
+      "pairs_CI_above_0[H-MC5]": 20,
+      "pairs_CI_above_0[H-L]": 20,
+      "pairs_CI_above_0[H-P2]": 20,
+      "pairs_CI_above_0[HT-MC5]": 19
+    },
+    "D": {
+      "pairs": 20,
+      "median_rho[H]": 0.7722,
+      "median_rho[L]": 0.7215,
+      "median_rho[MC5]": 0.691,
+      "median_rho[P2]": 0.7188,
+      "median_rho[HT]": 0.7515,
+      "median_rho[LT]": 0.6612,
+      "median_rho[MHT]": 0.581,
+      "median_rho[MH]": 0.6009,
+      "median_rho[S2]": 0.5366,
+      "pairs_CI_above_0[H-MC5]": 20,
+      "pairs_CI_above_0[H-L]": 20,
+      "pairs_CI_above_0[H-P2]": 20,
+      "pairs_CI_above_0[HT-MC5]": 18
+    }
+  },
+  "R2_recur_across_retraining": true,
+  "R2_flag_agreement_median_jaccard": 0.5006,
+  "R1": {
+    "gate6": {
+      "median_rho": 0.7594,
+      "pairs_beat_MC5": 19,
+      "holds": true
+    },
+    "strict_R1a": {
+      "median_rho": 0.759,
+      "pairs_beat_MC5": 19,
+      "holds": true
+    },
+    "fixed_R1b": {
+      "median_rho": 0.7581,
+      "pairs_beat_MC5": 19,
+      "holds": true
+    }
+  },
+  "R3_precision_at_20pct_median": {
+    "H": 0.6338,
+    "HT": 0.6108,
+    "MC5": 0.5546,
+    "P2": 0.5724,
+    "S2": 0.4556,
+    "LT": 0.5378,
+    "MHT": 0.4671
+  },
+  "R3_tree_adds_value": true,
+  "R4": {
+    "share_equivalent_seed_pairs": 0.5789,
+    "pairs_with_equivalent": 20,
+    "pairs_ratio_ge_0.9": 20,
+    "persists": true,
+    "ndcg_cv_median": 0.0166
+  },
+  "R5_intersection": {
+    "median_of_pair_medians_shared": 4.0,
+    "median_of_pair_means_shared": 4.132
+  },
+  "R5_boundary": {
+    "share_test_in_hist_by_dataset": {
+      "Baby_Products": 0.0,
+      "Industrial_and_Scientific": 0.0,
+      "ML-1M": 0.0,
+      "Musical_Instruments": 0.0,
+      "Video_Games": 0.0
+    },
+    "max_share_zero_span": 0.0
+  },
+  "R5_deciles_monotone_pairs": 20,
+  "R6_leave_one_out_median_rho_H": {
+    "without ML-1M": 0.7842,
+    "without Video_Games": 0.7699,
+    "without Musical_Instruments": 0.7828,
+    "without Industrial_and_Scientific": 0.7739,
+    "without Baby_Products": 0.7777,
+    "without SASRec": 0.7763,
+    "without GRU4Rec": 0.7674,
+    "without DAE": 0.7753,
+    "without BERT4Rec": 0.7791
+  }
+}

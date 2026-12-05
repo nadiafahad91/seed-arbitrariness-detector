@@ -1,0 +1,23 @@
+{
+  "A1_pairs": 15,
+  "A1": true,
+  "A2_pairs": 11,
+  "A2": true,
+  "framing": "uncertainty adds beyond score geometry",
+  "B0_pairs": 12,
+  "B0": true,
+  "B1_pairs": 9,
+  "B1": false,
+  "B2_pairs": 15,
+  "B2": true,
+  "decision": "GO: analytical paper; Test B reported as negative",
+  "borderline_counts": {
+    "B1": 9
+  },
+  "G_star_counts": {
+    "d_entropy": 15
+  },
+  "mc_replay_min_spearman": 0.9999999999999998,
+  "mc_replay_max_abs_diff": 0.0,
+  "det_top10_match_alt1_min": 0.9998344370860928
+}

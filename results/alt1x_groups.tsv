@@ -1,0 +1,196 @@
+dataset	backbone	grouping	level	mean_dis10	n
+ML-1M	SASRec	hist_len_quintile	1	0.3711054897372768	595
+ML-1M	SASRec	hist_len_quintile	2	0.3975217529803639	594
+ML-1M	SASRec	hist_len_quintile	3	0.4195841971227668	595
+ML-1M	SASRec	hist_len_quintile	4	0.44910838620770765	594
+ML-1M	SASRec	hist_len_quintile	5	0.4764143011216144	595
+ML-1M	SASRec	target_pop_quintile	1	0.45589092336822395	595
+ML-1M	SASRec	target_pop_quintile	2	0.4290188163994598	594
+ML-1M	SASRec	target_pop_quintile	3	0.4215042251550044	595
+ML-1M	SASRec	target_pop_quintile	4	0.40208472032126535	594
+ML-1M	SASRec	target_pop_quintile	5	0.40520934679557885	595
+ML-1M	SASRec	accuracy_group	hit@10	0.3549148057276998	965
+ML-1M	SASRec	accuracy_group	rank 11-100	0.423295148594935	1065
+ML-1M	SASRec	accuracy_group	rank >100	0.49154088520250794	943
+ML-1M	GRU4Rec	hist_len_quintile	1	0.4829749323550869	595
+ML-1M	GRU4Rec	hist_len_quintile	2	0.5046673946430021	594
+ML-1M	GRU4Rec	hist_len_quintile	3	0.5392705615928033	595
+ML-1M	GRU4Rec	hist_len_quintile	4	0.5731749929851951	594
+ML-1M	GRU4Rec	hist_len_quintile	5	0.6137022172430763	595
+ML-1M	GRU4Rec	target_pop_quintile	1	0.5890548433729483	595
+ML-1M	GRU4Rec	target_pop_quintile	2	0.5511639998360923	594
+ML-1M	GRU4Rec	target_pop_quintile	3	0.5336417926363812	595
+ML-1M	GRU4Rec	target_pop_quintile	4	0.5264927064228125	594
+ML-1M	GRU4Rec	target_pop_quintile	5	0.5134364444814011	595
+ML-1M	GRU4Rec	accuracy_group	hit@10	0.46685109656401214	898
+ML-1M	GRU4Rec	accuracy_group	rank 11-100	0.5331606475382498	1073
+ML-1M	GRU4Rec	accuracy_group	rank >100	0.6210714639588316	1002
+ML-1M	DAE	hist_len_quintile	1	0.42370253453064294	595
+ML-1M	DAE	hist_len_quintile	2	0.44163037648068565	594
+ML-1M	DAE	hist_len_quintile	3	0.47413304943484197	595
+ML-1M	DAE	hist_len_quintile	4	0.5099647364569548	594
+ML-1M	DAE	hist_len_quintile	5	0.5301355536356968	595
+ML-1M	DAE	target_pop_quintile	1	0.5055026725617563	595
+ML-1M	DAE	target_pop_quintile	2	0.4816079033368023	594
+ML-1M	DAE	target_pop_quintile	3	0.47572618280920176	595
+ML-1M	DAE	target_pop_quintile	4	0.4577259536403348	594
+ML-1M	DAE	target_pop_quintile	5	0.45898293103785215	595
+ML-1M	DAE	accuracy_group	hit@10	0.41818035946095067	420
+ML-1M	DAE	accuracy_group	rank 11-100	0.4628645744667646	1013
+ML-1M	DAE	accuracy_group	rank >100	0.5002420513306686	1540
+Video_Games	SASRec	hist_len_quintile	1	0.6542956306498923	9524
+Video_Games	SASRec	hist_len_quintile	2	0.6609981884177968	9524
+Video_Games	SASRec	hist_len_quintile	3	0.6622405875040249	9524
+Video_Games	SASRec	hist_len_quintile	4	0.6716127864432279	9524
+Video_Games	SASRec	hist_len_quintile	5	0.6912555687633688	9524
+Video_Games	SASRec	target_pop_quintile	1	0.7250576347168971	9524
+Video_Games	SASRec	target_pop_quintile	2	0.697358104533419	9524
+Video_Games	SASRec	target_pop_quintile	3	0.6722877511388986	9524
+Video_Games	SASRec	target_pop_quintile	4	0.644339332714261	9524
+Video_Games	SASRec	target_pop_quintile	5	0.6013599386748353	9524
+Video_Games	SASRec	accuracy_group	hit@10	0.5888241782900911	4691
+Video_Games	SASRec	accuracy_group	rank 11-100	0.6389162501373195	9460
+Video_Games	SASRec	accuracy_group	rank >100	0.6874323689539207	33469
+Video_Games	GRU4Rec	hist_len_quintile	1	0.6945958309731498	9524
+Video_Games	GRU4Rec	hist_len_quintile	2	0.7002746799648192	9524
+Video_Games	GRU4Rec	hist_len_quintile	3	0.7020766057134421	9524
+Video_Games	GRU4Rec	hist_len_quintile	4	0.7087541035650212	9524
+Video_Games	GRU4Rec	hist_len_quintile	5	0.7262520782427068	9524
+Video_Games	GRU4Rec	target_pop_quintile	1	0.7655066568034361	9524
+Video_Games	GRU4Rec	target_pop_quintile	2	0.7344063523894532	9524
+Video_Games	GRU4Rec	target_pop_quintile	3	0.7076744849803186	9524
+Video_Games	GRU4Rec	target_pop_quintile	4	0.6816227561676489	9524
+Video_Games	GRU4Rec	target_pop_quintile	5	0.6427430481182824	9524
+Video_Games	GRU4Rec	accuracy_group	hit@10	0.6224254881747928	4293
+Video_Games	GRU4Rec	accuracy_group	rank 11-100	0.6745969399857581	9027
+Video_Games	GRU4Rec	accuracy_group	rank >100	0.7252671724938489	34300
+Video_Games	DAE	hist_len_quintile	1	0.6915105822010638	9524
+Video_Games	DAE	hist_len_quintile	2	0.6940702079097357	9524
+Video_Games	DAE	hist_len_quintile	3	0.6837030063544016	9524
+Video_Games	DAE	hist_len_quintile	4	0.677195460567564	9524
+Video_Games	DAE	hist_len_quintile	5	0.674027607276005	9524
+Video_Games	DAE	target_pop_quintile	1	0.7366107669655624	9524
+Video_Games	DAE	target_pop_quintile	2	0.7084332083026923	9524
+Video_Games	DAE	target_pop_quintile	3	0.6850262224069377	9524
+Video_Games	DAE	target_pop_quintile	4	0.6604975611002669	9524
+Video_Games	DAE	target_pop_quintile	5	0.6299391055333108	9524
+Video_Games	DAE	accuracy_group	hit@10	0.6168150154387739	3745
+Video_Games	DAE	accuracy_group	rank 11-100	0.6565048638767367	8512
+Video_Games	DAE	accuracy_group	rank >100	0.6978696870044888	35363
+Musical_Instruments	SASRec	hist_len_quintile	1	0.7160585243392521	5770
+Musical_Instruments	SASRec	hist_len_quintile	2	0.7181672429563731	5770
+Musical_Instruments	SASRec	hist_len_quintile	3	0.723566788726269	5770
+Musical_Instruments	SASRec	hist_len_quintile	4	0.7326901260751618	5770
+Musical_Instruments	SASRec	hist_len_quintile	5	0.7559470207826845	5770
+Musical_Instruments	SASRec	target_pop_quintile	1	0.7576877142016702	5770
+Musical_Instruments	SASRec	target_pop_quintile	2	0.7452089331385198	5770
+Musical_Instruments	SASRec	target_pop_quintile	3	0.7360318892892361	5770
+Musical_Instruments	SASRec	target_pop_quintile	4	0.7226794111968039	5770
+Musical_Instruments	SASRec	target_pop_quintile	5	0.6848217550535105	5770
+Musical_Instruments	SASRec	accuracy_group	hit@10	0.6462108949998496	1670
+Musical_Instruments	SASRec	accuracy_group	rank 11-100	0.6994656725045897	3888
+Musical_Instruments	SASRec	accuracy_group	rank >100	0.7402200178717375	23292
+Musical_Instruments	GRU4Rec	hist_len_quintile	1	0.7709545231357235	5770
+Musical_Instruments	GRU4Rec	hist_len_quintile	2	0.7708412739548888	5770
+Musical_Instruments	GRU4Rec	hist_len_quintile	3	0.7783578601216539	5770
+Musical_Instruments	GRU4Rec	hist_len_quintile	4	0.7899068733268394	5770
+Musical_Instruments	GRU4Rec	hist_len_quintile	5	0.8151259282454586	5770
+Musical_Instruments	GRU4Rec	target_pop_quintile	1	0.8112525699712682	5770
+Musical_Instruments	GRU4Rec	target_pop_quintile	2	0.7997807114153005	5770
+Musical_Instruments	GRU4Rec	target_pop_quintile	3	0.792974236677455	5770
+Musical_Instruments	GRU4Rec	target_pop_quintile	4	0.7770977590305034	5770
+Musical_Instruments	GRU4Rec	target_pop_quintile	5	0.7440811816900372	5770
+Musical_Instruments	GRU4Rec	accuracy_group	hit@10	0.6962170245819431	1584
+Musical_Instruments	GRU4Rec	accuracy_group	rank 11-100	0.7490778824892016	3696
+Musical_Instruments	GRU4Rec	accuracy_group	rank >100	0.7966451525909651	23570
+Musical_Instruments	DAE	hist_len_quintile	1	0.6562723854048015	5770
+Musical_Instruments	DAE	hist_len_quintile	2	0.6495953868091969	5770
+Musical_Instruments	DAE	hist_len_quintile	3	0.647238356021442	5770
+Musical_Instruments	DAE	hist_len_quintile	4	0.6325461129664841	5770
+Musical_Instruments	DAE	hist_len_quintile	5	0.6234059803993566	5770
+Musical_Instruments	DAE	target_pop_quintile	1	0.674457028998374	5770
+Musical_Instruments	DAE	target_pop_quintile	2	0.659172442293408	5770
+Musical_Instruments	DAE	target_pop_quintile	3	0.6465816093948288	5770
+Musical_Instruments	DAE	target_pop_quintile	4	0.6288713981582642	5770
+Musical_Instruments	DAE	target_pop_quintile	5	0.5999757427564061	5770
+Musical_Instruments	DAE	accuracy_group	hit@10	0.5932941477371595	1563
+Musical_Instruments	DAE	accuracy_group	rank 11-100	0.6264145871579988	3813
+Musical_Instruments	DAE	accuracy_group	rank >100	0.6475431696725211	23474
+Industrial_and_Scientific	SASRec	hist_len_quintile	1	0.8118039141007242	5132
+Industrial_and_Scientific	SASRec	hist_len_quintile	2	0.8111941807845962	5131
+Industrial_and_Scientific	SASRec	hist_len_quintile	3	0.8105146809674674	5132
+Industrial_and_Scientific	SASRec	hist_len_quintile	4	0.8090058530648208	5131
+Industrial_and_Scientific	SASRec	hist_len_quintile	5	0.8121003970625058	5132
+Industrial_and_Scientific	SASRec	target_pop_quintile	1	0.8362773313514912	5132
+Industrial_and_Scientific	SASRec	target_pop_quintile	2	0.826726254846803	5131
+Industrial_and_Scientific	SASRec	target_pop_quintile	3	0.8178805840154593	5132
+Industrial_and_Scientific	SASRec	target_pop_quintile	4	0.8050299442088441	5131
+Industrial_and_Scientific	SASRec	target_pop_quintile	5	0.7687071633434104	5132
+Industrial_and_Scientific	SASRec	accuracy_group	hit@10	0.7062670439344503	1059
+Industrial_and_Scientific	SASRec	accuracy_group	rank 11-100	0.7488328471025624	2491
+Industrial_and_Scientific	SASRec	accuracy_group	rank >100	0.8229331110745899	22108
+Industrial_and_Scientific	GRU4Rec	hist_len_quintile	1	0.8329196960270068	5132
+Industrial_and_Scientific	GRU4Rec	hist_len_quintile	2	0.8327886279668019	5131
+Industrial_and_Scientific	GRU4Rec	hist_len_quintile	3	0.8301149369907076	5132
+Industrial_and_Scientific	GRU4Rec	hist_len_quintile	4	0.8292363608951363	5131
+Industrial_and_Scientific	GRU4Rec	hist_len_quintile	5	0.832205666771805	5132
+Industrial_and_Scientific	GRU4Rec	target_pop_quintile	1	0.8577518896531937	5132
+Industrial_and_Scientific	GRU4Rec	target_pop_quintile	2	0.8448851288723721	5131
+Industrial_and_Scientific	GRU4Rec	target_pop_quintile	3	0.8375927427537673	5132
+Industrial_and_Scientific	GRU4Rec	target_pop_quintile	4	0.8254769111399695	5131
+Industrial_and_Scientific	GRU4Rec	target_pop_quintile	5	0.7915602407549825	5132
+Industrial_and_Scientific	GRU4Rec	accuracy_group	hit@10	0.7191775692959448	969
+Industrial_and_Scientific	GRU4Rec	accuracy_group	rank 11-100	0.7642793540098495	2522
+Industrial_and_Scientific	GRU4Rec	accuracy_group	rank >100	0.8440036017913929	22167
+Industrial_and_Scientific	DAE	hist_len_quintile	1	0.8055854757476072	5132
+Industrial_and_Scientific	DAE	hist_len_quintile	2	0.8040381470787346	5131
+Industrial_and_Scientific	DAE	hist_len_quintile	3	0.7903672673210437	5132
+Industrial_and_Scientific	DAE	hist_len_quintile	4	0.7789203133145406	5131
+Industrial_and_Scientific	DAE	hist_len_quintile	5	0.7634521829282471	5132
+Industrial_and_Scientific	DAE	target_pop_quintile	1	0.8133344228853133	5132
+Industrial_and_Scientific	DAE	target_pop_quintile	2	0.8015451990546013	5131
+Industrial_and_Scientific	DAE	target_pop_quintile	3	0.7960096044737365	5132
+Industrial_and_Scientific	DAE	target_pop_quintile	4	0.7835013399825991	5131
+Industrial_and_Scientific	DAE	target_pop_quintile	5	0.7479732268681712	5132
+Industrial_and_Scientific	DAE	accuracy_group	hit@10	0.6949480104959541	846
+Industrial_and_Scientific	DAE	accuracy_group	rank 11-100	0.7418902996283537	2506
+Industrial_and_Scientific	DAE	accuracy_group	rank >100	0.7972528841004997	22306
+Baby_Products	SASRec	hist_len_quintile	1	0.6994304569200848	15102
+Baby_Products	SASRec	hist_len_quintile	2	0.7024840880536318	15101
+Baby_Products	SASRec	hist_len_quintile	3	0.7068512534177623	15101
+Baby_Products	SASRec	hist_len_quintile	4	0.71000773053771	15101
+Baby_Products	SASRec	hist_len_quintile	5	0.7249450168161033	15101
+Baby_Products	SASRec	target_pop_quintile	1	0.7380686676378193	15102
+Baby_Products	SASRec	target_pop_quintile	2	0.7238584360820182	15101
+Baby_Products	SASRec	target_pop_quintile	3	0.7071422074494012	15101
+Baby_Products	SASRec	target_pop_quintile	4	0.6950620506721756	15101
+Baby_Products	SASRec	target_pop_quintile	5	0.6795846252514234	15101
+Baby_Products	SASRec	accuracy_group	hit@10	0.6473451417656615	3050
+Baby_Products	SASRec	accuracy_group	rank 11-100	0.6867638650035571	8905
+Baby_Products	SASRec	accuracy_group	rank >100	0.7147701576610067	63551
+Baby_Products	GRU4Rec	hist_len_quintile	1	0.737990159083484	15102
+Baby_Products	GRU4Rec	hist_len_quintile	2	0.7402958989245998	15101
+Baby_Products	GRU4Rec	hist_len_quintile	3	0.7452431273047381	15101
+Baby_Products	GRU4Rec	hist_len_quintile	4	0.7469232744514885	15101
+Baby_Products	GRU4Rec	hist_len_quintile	5	0.7667098532347086	15101
+Baby_Products	GRU4Rec	target_pop_quintile	1	0.775752699721646	15102
+Baby_Products	GRU4Rec	target_pop_quintile	2	0.7611915741271474	15101
+Baby_Products	GRU4Rec	target_pop_quintile	3	0.7469875772234319	15101
+Baby_Products	GRU4Rec	target_pop_quintile	4	0.7343342500200154	15101
+Baby_Products	GRU4Rec	target_pop_quintile	5	0.7188937112418796	15101
+Baby_Products	GRU4Rec	accuracy_group	hit@10	0.692142755327775	2862
+Baby_Products	GRU4Rec	accuracy_group	rank 11-100	0.7253652932983784	8787
+Baby_Products	GRU4Rec	accuracy_group	rank >100	0.7529468763142072	63857
+Baby_Products	DAE	hist_len_quintile	1	0.7315228504762993	15102
+Baby_Products	DAE	hist_len_quintile	2	0.7279094597245263	15101
+Baby_Products	DAE	hist_len_quintile	3	0.7209287889932438	15101
+Baby_Products	DAE	hist_len_quintile	4	0.7052766054126962	15101
+Baby_Products	DAE	hist_len_quintile	5	0.6884191679190699	15101
+Baby_Products	DAE	target_pop_quintile	1	0.7451802487192127	15102
+Baby_Products	DAE	target_pop_quintile	2	0.7274774165015067	15101
+Baby_Products	DAE	target_pop_quintile	3	0.7106230484609409	15101
+Baby_Products	DAE	target_pop_quintile	4	0.7022193604016091	15101
+Baby_Products	DAE	target_pop_quintile	5	0.6885558940390003	15101
+Baby_Products	DAE	accuracy_group	hit@10	0.6634833634117875	2512
+Baby_Products	DAE	accuracy_group	rank 11-100	0.6934967722968939	8271
+Baby_Products	DAE	accuracy_group	rank >100	0.7195275611808027	64723

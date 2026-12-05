@@ -1,0 +1,6 @@
+predictor	extra_passes_per_user	extra_training_runs	needs_retraining_labels	median_rho_over_20_pairs
+MC5	5	0	False	0.6844433246825947
+MC20	20	0	False	0.7341482090158222
+S1 to S8, S*	0	0	False	0.610631199504414
+L	0	0	True	0.7370360780771587
+P2	1	1	False	0.7094227754732676

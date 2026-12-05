@@ -1,0 +1,52 @@
+{
+  "C1_pairs_ref42": 15,
+  "C1": true,
+  "C2_pairs_ref42": 15,
+  "C2": true,
+  "C3_counts_by_ref": [
+    {
+      "ref_seed": 1,
+      "C1_pass": 15,
+      "C2_pass": 15
+    },
+    {
+      "ref_seed": 2,
+      "C1_pass": 15,
+      "C2_pass": 15
+    },
+    {
+      "ref_seed": 3,
+      "C1_pass": 15,
+      "C2_pass": 15
+    },
+    {
+      "ref_seed": 4,
+      "C1_pass": 15,
+      "C2_pass": 15
+    },
+    {
+      "ref_seed": 42,
+      "C1_pass": 15,
+      "C2_pass": 15
+    }
+  ],
+  "C3": true,
+  "decision": "GO: full analytical paper",
+  "C0_median_dis10_ref42": {
+    "ML-1M/SASRec": 0.4158,
+    "ML-1M/GRU4Rec": 0.5382,
+    "ML-1M/DAE": 0.4799,
+    "Video_Games/SASRec": 0.6814,
+    "Video_Games/GRU4Rec": 0.7204,
+    "Video_Games/DAE": 0.6908,
+    "Musical_Instruments/SASRec": 0.7467,
+    "Musical_Instruments/GRU4Rec": 0.8074,
+    "Musical_Instruments/DAE": 0.6444,
+    "Industrial_and_Scientific/SASRec": 0.8548,
+    "Industrial_and_Scientific/GRU4Rec": 0.8755,
+    "Industrial_and_Scientific/DAE": 0.8276,
+    "Baby_Products/SASRec": 0.7198,
+    "Baby_Products/GRU4Rec": 0.759,
+    "Baby_Products/DAE": 0.7206
+  }
+}

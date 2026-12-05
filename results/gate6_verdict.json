@@ -1,0 +1,38 @@
+{
+  "counts_of_20": {
+    "G6_1": 20,
+    "G6_2": 20,
+    "G6_3": 20,
+    "G6_4": 19,
+    "G6_5": 20,
+    "G6_6": 16
+  },
+  "pass": {
+    "G6_1": true,
+    "G6_2": true,
+    "G6_3": true,
+    "G6_4": true,
+    "G6_5": true,
+    "G6_6": true
+  },
+  "part1": true,
+  "part2": true,
+  "framing": "Transferable hybrid detector proposed: label-free on a new dataset, beats MC5 and the cheap signals",
+  "qualifiers": [
+    "beats one extra retrain within dataset",
+    "matches or beats one extra retrain after transfer"
+  ],
+  "borderline": {},
+  "median_rho_part1": {
+    "H": 0.7758,
+    "MC5": 0.6913,
+    "L": 0.7366,
+    "P2": 0.7122
+  },
+  "median_rho_part2": {
+    "HT": 0.7594,
+    "MC5": 0.6913,
+    "S2": 0.5366,
+    "P2": 0.7122
+  }
+}

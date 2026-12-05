@@ -1,0 +1,12 @@
+experiment	section	backbones	reference_seed	p2_partner_seed	outcome_seeds	notes
+characterisation_development	5.1	BERT4Rec	42		1,2,3,4	setting reported for BERT4Rec
+characterisation_replication	5.1	SASRec,GRU4Rec,DAE	5		6,7,8,9	DAE = MeanPool in the paper
+source_decomposition	5.2	SASRec,GRU4Rec	base (init=order=dropout=42)		3 models per condition	ML-1M and Video_Games; conditions INIT, ORDER, DROPOUT, ALL, BIT, BITL, HW, NULL
+targeted_ensembling	5.3	all	42,3,6 (base of each deployment)		deployments {42,1,2},{3,4,5},{6,7,8}	Dis@10 between deployments
+baseline_comparison	5.4	all	42	1	5,6,7,8,9
+hybrid_confirmation	5.5	all	5	6	42,1,2,3,4
+robustness_partition_A	5.6	all	42	1	5,6,7,8,9
+robustness_partition_B	5.6	all	5	6	42,1,2,3,4	same as hybrid_confirmation
+robustness_partition_C	5.6	all	7	6	42,1,2,3,4
+robustness_partition_D	5.6	all	9	8	42,1,2,3,4
+untouched_dataset_beauty	5.6	all	5	6	42,1,2,3,4	Amazon Beauty 2014 5-core, 28 new models

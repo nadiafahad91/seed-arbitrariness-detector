@@ -1,0 +1,40 @@
+{
+  "counts_of_20": {
+    "G5_1": 13,
+    "G5_2a": 3,
+    "G5_2b": 13,
+    "G5_2c": 15
+  },
+  "G5_1": false,
+  "G5_2a": false,
+  "G5_2b": false,
+  "G5_2c": true,
+  "framing": "A single cheap signal is as good as MC5: recommend that signal; MC5 not needed",
+  "borderline": {
+    "G5_1": 13,
+    "G5_2b": 13,
+    "G5_2c": 15
+  },
+  "median_rho_over_20_pairs": {
+    "MC5": 0.6844,
+    "MC20": 0.7341,
+    "S*": 0.6106,
+    "L": 0.737,
+    "P2": 0.7094,
+    "L+MC5 (exploratory)": 0.7829,
+    "log_test_rank (uses label)": 0.1889,
+    "S1_log_hist_len": 0.0787,
+    "S2_hist_popularity": 0.5439,
+    "S3_d_entropy": 0.4368,
+    "S4_d_one_minus_maxp": 0.4566,
+    "S5_d_neg_margin": 0.226,
+    "S6_g_gap10_raw": 0.1072,
+    "S7_g_gap10_norm": 0.0203,
+    "S8_g_top20_flat": 0.0812
+  },
+  "S_star_counts": {
+    "S2_hist_popularity": 11,
+    "S3_d_entropy": 5,
+    "S4_d_one_minus_maxp": 4
+  }
+}

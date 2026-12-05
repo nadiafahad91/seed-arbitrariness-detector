@@ -1,0 +1,5 @@
+dataset	backbone	param	share_users_differ_from_BASE	mean_dis10_BITL	mean_dis10_ALL	ratio_to_ALL	rho_with_ALL	rho_detector
+ML-1M	SASRec	encoder.layers.0.self_attn.in_proj_weight	0.0	0.0	0.42530024925635995	0.0		
+ML-1M	GRU4Rec	gru.weight_ih_l0	0.0001121201928467317	0.0	0.5406797797795623	0.0		
+Video_Games	SASRec	encoder.layers.0.self_attn.in_proj_weight	0.000251994960100798	0.0	0.6684246527541875	0.0		
+Video_Games	GRU4Rec	gru.weight_ih_l0	0.00015399692006159876	7.636210912145387e-06	0.7092712880022566	1.0766276657911312e-05	0.004017867353769287	0.0004221795846967713

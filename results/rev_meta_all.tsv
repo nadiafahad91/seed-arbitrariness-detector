@@ -1,0 +1,246 @@
+tag	dataset	backbone	seeds	bit	users	items	epochs	best_valid_ndcg10	minutes	file	flip
+Baby_Products_BERT4Rec_seed1	Baby_Products	BERT4Rec	1		150777	36013	13	0.020582155516251227	4.770984836419424	gate3_meta_Baby_Products_BERT4Rec_seed1.json	
+Baby_Products_BERT4Rec_seed2	Baby_Products	BERT4Rec	2		150777	36013	20	0.021093090083492434	6.300659422079722	gate3_meta_Baby_Products_BERT4Rec_seed2.json	
+Baby_Products_BERT4Rec_seed3	Baby_Products	BERT4Rec	3		150777	36013	16	0.02010443573183639	5.459634462992351	gate3_meta_Baby_Products_BERT4Rec_seed3.json	
+Baby_Products_BERT4Rec_seed4	Baby_Products	BERT4Rec	4		150777	36013	20	0.021852850657586596	6.36336350440979	gate3_meta_Baby_Products_BERT4Rec_seed4.json	
+Baby_Products_BERT4Rec_seed42	Baby_Products	BERT4Rec	42		150777	36013	21	0.02052172109672486	6.530309434731802	gate3_meta_Baby_Products_BERT4Rec_seed42.json	
+Baby_Products_BERT4Rec_seed5	Baby_Products	BERT4Rec	5		150777	36013	14	0.020857344228326177	5.039289645353953	gate3_meta_Baby_Products_BERT4Rec_seed5.json	
+Baby_Products_BERT4Rec_seed6	Baby_Products	BERT4Rec	6		150777	36013	22	0.020836214274009446	6.777556427319845	gate3_meta_Baby_Products_BERT4Rec_seed6.json	
+Baby_Products_BERT4Rec_seed7	Baby_Products	BERT4Rec	7		150777	36013	19	0.02126001416388433	6.088791378339132	gate3_meta_Baby_Products_BERT4Rec_seed7.json	
+Baby_Products_BERT4Rec_seed8	Baby_Products	BERT4Rec	8		150777	36013	21	0.02167810493720601	6.500553572177887	gate3_meta_Baby_Products_BERT4Rec_seed8.json	
+Baby_Products_BERT4Rec_seed9	Baby_Products	BERT4Rec	9		150777	36013	21	0.02073410869014602	6.469044776757558	gate3_meta_Baby_Products_BERT4Rec_seed9.json	
+Baby_Products_DAE_seed5	Baby_Products	DAE	5		150777	36013	11	0.023209462327742257	3.7214415073394775	gate3_meta_Baby_Products_DAE_seed5.json	
+Baby_Products_DAE_seed6	Baby_Products	DAE	6		150777	36013	10	0.022573963374519012	3.5178747812906903	gate3_meta_Baby_Products_DAE_seed6.json	
+Baby_Products_DAE_seed7	Baby_Products	DAE	7		150777	36013	12	0.022185266585058025	3.954934501647949	gate3_meta_Baby_Products_DAE_seed7.json	
+Baby_Products_DAE_seed8	Baby_Products	DAE	8		150777	36013	16	0.02160653144936517	4.709312629699707	gate3_meta_Baby_Products_DAE_seed8.json	
+Baby_Products_DAE_seed9	Baby_Products	DAE	9		150777	36013	12	0.021848764538090985	3.8607492208480836	gate3_meta_Baby_Products_DAE_seed9.json	
+Baby_Products_GRU4Rec_seed5	Baby_Products	GRU4Rec	5		150777	36013	13	0.024705166918547433	4.16994545062383	gate3_meta_Baby_Products_GRU4Rec_seed5.json	
+Baby_Products_GRU4Rec_seed6	Baby_Products	GRU4Rec	6		150777	36013	14	0.0252857421059011	4.382196974754334	gate3_meta_Baby_Products_GRU4Rec_seed6.json	
+Baby_Products_GRU4Rec_seed7	Baby_Products	GRU4Rec	7		150777	36013	15	0.025628311083289695	4.615520453453064	gate3_meta_Baby_Products_GRU4Rec_seed7.json	
+Baby_Products_GRU4Rec_seed8	Baby_Products	GRU4Rec	8		150777	36013	13	0.02423160333376592	4.169041605790456	gate3_meta_Baby_Products_GRU4Rec_seed8.json	
+Baby_Products_GRU4Rec_seed9	Baby_Products	GRU4Rec	9		150777	36013	17	0.02363357707426461	5.053239341576894	gate3_meta_Baby_Products_GRU4Rec_seed9.json	
+Baby_Products_SASRec_seed5	Baby_Products	SASRec	5		150777	36013	12	0.025947410010317362	5.853307843208313	gate3_meta_Baby_Products_SASRec_seed5.json	
+Baby_Products_SASRec_seed6	Baby_Products	SASRec	6		150777	36013	15	0.026751158842695247	6.819534393151601	gate3_meta_Baby_Products_SASRec_seed6.json	
+Baby_Products_SASRec_seed7	Baby_Products	SASRec	7		150777	36013	19	0.02798923252822376	8.200407540798187	gate3_meta_Baby_Products_SASRec_seed7.json	
+Baby_Products_SASRec_seed8	Baby_Products	SASRec	8		150777	36013	13	0.02634223013941089	6.215337868531545	gate3_meta_Baby_Products_SASRec_seed8.json	
+Baby_Products_SASRec_seed9	Baby_Products	SASRec	9		150777	36013	19	0.027174272109788056	8.143921534220377	gate3_meta_Baby_Products_SASRec_seed9.json	
+Beauty2014_BERT4Rec_seed1	Beauty2014	BERT4Rec	1		22363	12101	33	0.046475491047313654	1.288447101910909	gate3_meta_Beauty2014_BERT4Rec_seed1.json	
+Beauty2014_BERT4Rec_seed2	Beauty2014	BERT4Rec	2		22363	12101	43	0.04649154933335352	1.6632182757059732	gate3_meta_Beauty2014_BERT4Rec_seed2.json	
+Beauty2014_BERT4Rec_seed3	Beauty2014	BERT4Rec	3		22363	12101	31	0.04609347094836538	1.2109651565551758	gate3_meta_Beauty2014_BERT4Rec_seed3.json	
+Beauty2014_BERT4Rec_seed4	Beauty2014	BERT4Rec	4		22363	12101	32	0.0465320580524004	1.2417378425598145	gate3_meta_Beauty2014_BERT4Rec_seed4.json	
+Beauty2014_BERT4Rec_seed42	Beauty2014	BERT4Rec	42		22363	12101	27	0.04659101227368633	1.060465125242869	gate3_meta_Beauty2014_BERT4Rec_seed42.json	
+Beauty2014_BERT4Rec_seed5	Beauty2014	BERT4Rec	5		22363	12101	27	0.046745487362338425	1.2351648370424906	gate3_meta_Beauty2014_BERT4Rec_seed5.json	
+Beauty2014_BERT4Rec_seed6	Beauty2014	BERT4Rec	6		22363	12101	33	0.047042532554114266	1.2893930077552795	gate3_meta_Beauty2014_BERT4Rec_seed6.json	
+Beauty2014_DAE_seed1	Beauty2014	DAE	1		22363	12101	17	0.05670632120444432	0.4925874829292297	gate3_meta_Beauty2014_DAE_seed1.json	
+Beauty2014_DAE_seed2	Beauty2014	DAE	2		22363	12101	17	0.05755552777021144	0.5051673769950866	gate3_meta_Beauty2014_DAE_seed2.json	
+Beauty2014_DAE_seed3	Beauty2014	DAE	3		22363	12101	20	0.05722241019166205	0.5735087712605794	gate3_meta_Beauty2014_DAE_seed3.json	
+Beauty2014_DAE_seed4	Beauty2014	DAE	4		22363	12101	19	0.054676892467201955	0.5442142128944397	gate3_meta_Beauty2014_DAE_seed4.json	
+Beauty2014_DAE_seed42	Beauty2014	DAE	42		22363	12101	16	0.05481126007145831	0.4692710200945536	gate3_meta_Beauty2014_DAE_seed42.json	
+Beauty2014_DAE_seed5	Beauty2014	DAE	5		22363	12101	15	0.05498090465480615	0.5151529987653096	gate3_meta_Beauty2014_DAE_seed5.json	
+Beauty2014_DAE_seed6	Beauty2014	DAE	6		22363	12101	15	0.05442340588947654	0.4389139811197917	gate3_meta_Beauty2014_DAE_seed6.json	
+Beauty2014_GRU4Rec_seed1	Beauty2014	GRU4Rec	1		22363	12101	17	0.06678686131168247	0.500856856505076	gate3_meta_Beauty2014_GRU4Rec_seed1.json	
+Beauty2014_GRU4Rec_seed2	Beauty2014	GRU4Rec	2		22363	12101	16	0.06491896807432262	0.4829789479573568	gate3_meta_Beauty2014_GRU4Rec_seed2.json	
+Beauty2014_GRU4Rec_seed3	Beauty2014	GRU4Rec	3		22363	12101	18	0.06677558895125003	0.5359847863515218	gate3_meta_Beauty2014_GRU4Rec_seed3.json	
+Beauty2014_GRU4Rec_seed4	Beauty2014	GRU4Rec	4		22363	12101	14	0.0669473632363348	0.4179945627848307	gate3_meta_Beauty2014_GRU4Rec_seed4.json	
+Beauty2014_GRU4Rec_seed42	Beauty2014	GRU4Rec	42		22363	12101	17	0.06813860264866564	0.5038674632708232	gate3_meta_Beauty2014_GRU4Rec_seed42.json	
+Beauty2014_GRU4Rec_seed5	Beauty2014	GRU4Rec	5		22363	12101	13	0.06407510292444024	0.47270010312398275	gate3_meta_Beauty2014_GRU4Rec_seed5.json	
+Beauty2014_GRU4Rec_seed6	Beauty2014	GRU4Rec	6		22363	12101	19	0.0661634848594757	0.5483225504557292	gate3_meta_Beauty2014_GRU4Rec_seed6.json	
+Beauty2014_SASRec_seed1	Beauty2014	SASRec	1		22363	12101	17	0.06856561551234336	0.7645421028137207	gate3_meta_Beauty2014_SASRec_seed1.json	
+Beauty2014_SASRec_seed2	Beauty2014	SASRec	2		22363	12101	15	0.07086406156706046	0.6910669644673665	gate3_meta_Beauty2014_SASRec_seed2.json	
+Beauty2014_SASRec_seed3	Beauty2014	SASRec	3		22363	12101	14	0.06922946349152444	0.6493550856908162	gate3_meta_Beauty2014_SASRec_seed3.json	
+Beauty2014_SASRec_seed4	Beauty2014	SASRec	4		22363	12101	14	0.07097844781243048	0.6541967471440633	gate3_meta_Beauty2014_SASRec_seed4.json	
+Beauty2014_SASRec_seed42	Beauty2014	SASRec	42		22363	12101	15	0.07048666565822928	0.6849263151486714	gate3_meta_Beauty2014_SASRec_seed42.json	
+Beauty2014_SASRec_seed5	Beauty2014	SASRec	5		22363	12101	17	0.06750839801563108	0.9557057778040569	gate3_meta_Beauty2014_SASRec_seed5.json	
+Beauty2014_SASRec_seed6	Beauty2014	SASRec	6		22363	12101	13	0.0681707342804878	0.5876503030459086	gate3_meta_Beauty2014_SASRec_seed6.json	
+Industrial_and_Scientific_BERT4Rec_seed1	Industrial_and_Scientific	BERT4Rec	1		50985	25848	20	0.02210183740246857	1.9975074648857116	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed1.json	
+Industrial_and_Scientific_BERT4Rec_seed2	Industrial_and_Scientific	BERT4Rec	2		50985	25848	19	0.023831169411472886	1.934303633371989	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed2.json	
+Industrial_and_Scientific_BERT4Rec_seed3	Industrial_and_Scientific	BERT4Rec	3		50985	25848	13	0.022403869069648398	1.5112057288487752	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed3.json	
+Industrial_and_Scientific_BERT4Rec_seed4	Industrial_and_Scientific	BERT4Rec	4		50985	25848	20	0.022402387290380694	1.9946406881014507	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed4.json	
+Industrial_and_Scientific_BERT4Rec_seed42	Industrial_and_Scientific	BERT4Rec	42		50985	25848	24	0.0229985083753825	2.290256122748057	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed42.json	
+Industrial_and_Scientific_BERT4Rec_seed5	Industrial_and_Scientific	BERT4Rec	5		50985	25848	25	0.023755410117900506	2.3722715695699055	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed5.json	
+Industrial_and_Scientific_BERT4Rec_seed6	Industrial_and_Scientific	BERT4Rec	6		50985	25848	15	0.0229029381138166	1.634708289305369	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed6.json	
+Industrial_and_Scientific_BERT4Rec_seed7	Industrial_and_Scientific	BERT4Rec	7		50985	25848	14	0.021262354123936667	1.5655391971270243	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed7.json	
+Industrial_and_Scientific_BERT4Rec_seed8	Industrial_and_Scientific	BERT4Rec	8		50985	25848	18	0.023414441065386073	1.8496188839276633	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed8.json	
+Industrial_and_Scientific_BERT4Rec_seed9	Industrial_and_Scientific	BERT4Rec	9		50985	25848	20	0.023547883632394448	1.9876957496007284	gate3_meta_Industrial_and_Scientific_BERT4Rec_seed9.json	
+Industrial_and_Scientific_DAE_seed5	Industrial_and_Scientific	DAE	5		50985	25848	9	0.02429267358803311	0.9095429499944051	gate3_meta_Industrial_and_Scientific_DAE_seed5.json	
+Industrial_and_Scientific_DAE_seed6	Industrial_and_Scientific	DAE	6		50985	25848	10	0.024937925094813303	0.9662988702456157	gate3_meta_Industrial_and_Scientific_DAE_seed6.json	
+Industrial_and_Scientific_DAE_seed7	Industrial_and_Scientific	DAE	7		50985	25848	10	0.023711572281402162	0.968439269065857	gate3_meta_Industrial_and_Scientific_DAE_seed7.json	
+Industrial_and_Scientific_DAE_seed8	Industrial_and_Scientific	DAE	8		50985	25848	11	0.023988058255854646	1.0281277139981588	gate3_meta_Industrial_and_Scientific_DAE_seed8.json	
+Industrial_and_Scientific_DAE_seed9	Industrial_and_Scientific	DAE	9		50985	25848	9	0.02535300308262772	0.9087092757225037	gate3_meta_Industrial_and_Scientific_DAE_seed9.json	
+Industrial_and_Scientific_GRU4Rec_seed5	Industrial_and_Scientific	GRU4Rec	5		50985	25848	10	0.0250684415063605	0.9794681906700134	gate3_meta_Industrial_and_Scientific_GRU4Rec_seed5.json	
+Industrial_and_Scientific_GRU4Rec_seed6	Industrial_and_Scientific	GRU4Rec	6		50985	25848	11	0.02654948711405758	1.0334716757138571	gate3_meta_Industrial_and_Scientific_GRU4Rec_seed6.json	
+Industrial_and_Scientific_GRU4Rec_seed7	Industrial_and_Scientific	GRU4Rec	7		50985	25848	10	0.02604676806598779	0.9712027231852214	gate3_meta_Industrial_and_Scientific_GRU4Rec_seed7.json	
+Industrial_and_Scientific_GRU4Rec_seed8	Industrial_and_Scientific	GRU4Rec	8		50985	25848	9	0.0254592965345778	0.9062190055847168	gate3_meta_Industrial_and_Scientific_GRU4Rec_seed8.json	
+Industrial_and_Scientific_GRU4Rec_seed9	Industrial_and_Scientific	GRU4Rec	9		50985	25848	10	0.02726054470080811	0.9703293363253276	gate3_meta_Industrial_and_Scientific_GRU4Rec_seed9.json	
+Industrial_and_Scientific_SASRec_seed5	Industrial_and_Scientific	SASRec	5		50985	25848	10	0.029091481695597225	1.5376716653505962	gate3_meta_Industrial_and_Scientific_SASRec_seed5.json	
+Industrial_and_Scientific_SASRec_seed6	Industrial_and_Scientific	SASRec	6		50985	25848	11	0.028195301293146933	1.6179585456848145	gate3_meta_Industrial_and_Scientific_SASRec_seed6.json	
+Industrial_and_Scientific_SASRec_seed7	Industrial_and_Scientific	SASRec	7		50985	25848	11	0.029775382283060703	1.6247551918029786	gate3_meta_Industrial_and_Scientific_SASRec_seed7.json	
+Industrial_and_Scientific_SASRec_seed8	Industrial_and_Scientific	SASRec	8		50985	25848	11	0.028681520388346746	1.6276918053627014	gate3_meta_Industrial_and_Scientific_SASRec_seed8.json	
+Industrial_and_Scientific_SASRec_seed9	Industrial_and_Scientific	SASRec	9		50985	25848	12	0.030767875373102816	1.7105005304018657	gate3_meta_Industrial_and_Scientific_SASRec_seed9.json	
+ML-1M_BERT4Rec_seed1	ML-1M	BERT4Rec	1		6040	3706	78	0.13997214040547748	3.5617942969004313	gate3_meta_ML-1M_BERT4Rec_seed1.json	
+ML-1M_BERT4Rec_seed2	ML-1M	BERT4Rec	2		6040	3706	102	0.14875881005904365	4.605063354969024	gate3_meta_ML-1M_BERT4Rec_seed2.json	
+ML-1M_BERT4Rec_seed3	ML-1M	BERT4Rec	3		6040	3706	144	0.15346758071332156	6.450430436929067	gate3_meta_ML-1M_BERT4Rec_seed3.json	
+ML-1M_BERT4Rec_seed4	ML-1M	BERT4Rec	4		6040	3706	94	0.1446270083773468	4.280945245424906	gate3_meta_ML-1M_BERT4Rec_seed4.json	
+ML-1M_BERT4Rec_seed42	ML-1M	BERT4Rec	42		6040	3706	89	0.13992603979450066	4.053749263286591	gate3_meta_ML-1M_BERT4Rec_seed42.json	
+ML-1M_BERT4Rec_seed5	ML-1M	BERT4Rec	5		6040	3706	105	0.1496038645239285	4.753421219189962	gate3_meta_ML-1M_BERT4Rec_seed5.json	
+ML-1M_BERT4Rec_seed6	ML-1M	BERT4Rec	6		6040	3706	138	0.155477542602138	6.199969629446666	gate3_meta_ML-1M_BERT4Rec_seed6.json	
+ML-1M_BERT4Rec_seed7	ML-1M	BERT4Rec	7		6040	3706	82	0.14303807861166215	3.7611393531163535	gate3_meta_ML-1M_BERT4Rec_seed7.json	
+ML-1M_BERT4Rec_seed8	ML-1M	BERT4Rec	8		6040	3706	54	0.12889667661597554	2.538383189837138	gate3_meta_ML-1M_BERT4Rec_seed8.json	
+ML-1M_BERT4Rec_seed9	ML-1M	BERT4Rec	9		6040	3706	124	0.1500444583642899	5.584260920683543	gate3_meta_ML-1M_BERT4Rec_seed9.json	
+ML-1M_DAE_seed5	ML-1M	DAE	5		6040	3706	111	0.07803689529119567	3.4242825468381244	gate3_meta_ML-1M_DAE_seed5.json	
+ML-1M_DAE_seed6	ML-1M	DAE	6		6040	3706	82	0.07602533350151175	2.5454190333684283	gate3_meta_ML-1M_DAE_seed6.json	
+ML-1M_DAE_seed7	ML-1M	DAE	7		6040	3706	74	0.07781993116812204	2.297904829184214	gate3_meta_ML-1M_DAE_seed7.json	
+ML-1M_DAE_seed8	ML-1M	DAE	8		6040	3706	109	0.07981229822464557	3.350224443276723	gate3_meta_ML-1M_DAE_seed8.json	
+ML-1M_DAE_seed9	ML-1M	DAE	9		6040	3706	95	0.07693599204040386	2.9370895624160767	gate3_meta_ML-1M_DAE_seed9.json	
+ML-1M_GRU4Rec_seed5	ML-1M	GRU4Rec	5		6040	3706	106	0.18862253328332645	3.2820655425389607	gate3_meta_ML-1M_GRU4Rec_seed5.json	
+ML-1M_GRU4Rec_seed6	ML-1M	GRU4Rec	6		6040	3706	112	0.18417931275132957	3.4880617380142214	gate3_meta_ML-1M_GRU4Rec_seed6.json	
+ML-1M_GRU4Rec_seed7	ML-1M	GRU4Rec	7		6040	3706	123	0.1873581153022535	3.771194112300873	gate3_meta_ML-1M_GRU4Rec_seed7.json	
+ML-1M_GRU4Rec_seed8	ML-1M	GRU4Rec	8		6040	3706	60	0.17930892100920912	1.8548622727394104	gate3_meta_ML-1M_GRU4Rec_seed8.json	
+ML-1M_GRU4Rec_seed9	ML-1M	GRU4Rec	9		6040	3706	104	0.1851130372771517	3.1844298879305524	gate3_meta_ML-1M_GRU4Rec_seed9.json	
+ML-1M_SASRec_seed5	ML-1M	SASRec	5		6040	3706	78	0.19374954107564007	4.433234898249308	gate3_meta_ML-1M_SASRec_seed5.json	
+ML-1M_SASRec_seed6	ML-1M	SASRec	6		6040	3706	113	0.1958742863436181	6.364108896255493	gate3_meta_ML-1M_SASRec_seed6.json	
+ML-1M_SASRec_seed7	ML-1M	SASRec	7		6040	3706	70	0.1906299512932	3.9913424094518026	gate3_meta_ML-1M_SASRec_seed7.json	
+ML-1M_SASRec_seed8	ML-1M	SASRec	8		6040	3706	85	0.19427851797809795	4.808987828095754	gate3_meta_ML-1M_SASRec_seed8.json	
+ML-1M_SASRec_seed9	ML-1M	SASRec	9		6040	3706	81	0.19093963881309886	4.594574781258901	gate3_meta_ML-1M_SASRec_seed9.json	
+Musical_Instruments_BERT4Rec_seed1	Musical_Instruments	BERT4Rec	1		57439	24587	15	0.03098913398736638	1.8300450722376504	gate3_meta_Musical_Instruments_BERT4Rec_seed1.json	
+Musical_Instruments_BERT4Rec_seed2	Musical_Instruments	BERT4Rec	2		57439	24587	19	0.03347106854003128	2.1603657404581704	gate3_meta_Musical_Instruments_BERT4Rec_seed2.json	
+Musical_Instruments_BERT4Rec_seed3	Musical_Instruments	BERT4Rec	3		57439	24587	22	0.03201359308292286	2.3991679151852927	gate3_meta_Musical_Instruments_BERT4Rec_seed3.json	
+Musical_Instruments_BERT4Rec_seed4	Musical_Instruments	BERT4Rec	4		57439	24587	23	0.03294779413347778	2.5132989366849263	gate3_meta_Musical_Instruments_BERT4Rec_seed4.json	
+Musical_Instruments_BERT4Rec_seed42	Musical_Instruments	BERT4Rec	42		57439	24587	14	0.031186593501142102	1.7430518428484598	gate3_meta_Musical_Instruments_BERT4Rec_seed42.json	
+Musical_Instruments_BERT4Rec_seed5	Musical_Instruments	BERT4Rec	5		57439	24587	16	0.03298876689311546	1.9372141400973002	gate3_meta_Musical_Instruments_BERT4Rec_seed5.json	
+Musical_Instruments_BERT4Rec_seed6	Musical_Instruments	BERT4Rec	6		57439	24587	15	0.03228734612629777	1.8392533342043558	gate3_meta_Musical_Instruments_BERT4Rec_seed6.json	
+Musical_Instruments_BERT4Rec_seed7	Musical_Instruments	BERT4Rec	7		57439	24587	17	0.03285930593136363	2.0009185075759888	gate3_meta_Musical_Instruments_BERT4Rec_seed7.json	
+Musical_Instruments_BERT4Rec_seed8	Musical_Instruments	BERT4Rec	8		57439	24587	23	0.03278453658202431	2.5121318896611533	gate3_meta_Musical_Instruments_BERT4Rec_seed8.json	
+Musical_Instruments_BERT4Rec_seed9	Musical_Instruments	BERT4Rec	9		57439	24587	18	0.03334333499147007	2.0551508982976276	gate3_meta_Musical_Instruments_BERT4Rec_seed9.json	
+Musical_Instruments_DAE_seed5	Musical_Instruments	DAE	5		57439	24587	10	0.0346832878198518	1.1206510186195373	gate3_meta_Musical_Instruments_DAE_seed5.json	
+Musical_Instruments_DAE_seed6	Musical_Instruments	DAE	6		57439	24587	10	0.03314038398679197	1.1209968447685241	gate3_meta_Musical_Instruments_DAE_seed6.json	
+Musical_Instruments_DAE_seed7	Musical_Instruments	DAE	7		57439	24587	10	0.033901080457731075	1.1061301986376444	gate3_meta_Musical_Instruments_DAE_seed7.json	
+Musical_Instruments_DAE_seed8	Musical_Instruments	DAE	8		57439	24587	10	0.03385041855046516	1.112512262662252	gate3_meta_Musical_Instruments_DAE_seed8.json	
+Musical_Instruments_DAE_seed9	Musical_Instruments	DAE	9		57439	24587	12	0.03396103540909789	1.256239902973175	gate3_meta_Musical_Instruments_DAE_seed9.json	
+Musical_Instruments_GRU4Rec_seed5	Musical_Instruments	GRU4Rec	5		57439	24587	12	0.037325675799656094	1.2802301287651061	gate3_meta_Musical_Instruments_GRU4Rec_seed5.json	
+Musical_Instruments_GRU4Rec_seed6	Musical_Instruments	GRU4Rec	6		57439	24587	10	0.03496564381372862	1.2143594106038411	gate3_meta_Musical_Instruments_GRU4Rec_seed6.json	
+Musical_Instruments_GRU4Rec_seed7	Musical_Instruments	GRU4Rec	7		57439	24587	10	0.035057705020764295	1.1108572880427043	gate3_meta_Musical_Instruments_GRU4Rec_seed7.json	
+Musical_Instruments_GRU4Rec_seed8	Musical_Instruments	GRU4Rec	8		57439	24587	10	0.03420148733556131	1.1115770936012268	gate3_meta_Musical_Instruments_GRU4Rec_seed8.json	
+Musical_Instruments_GRU4Rec_seed9	Musical_Instruments	GRU4Rec	9		57439	24587	12	0.03467292002252235	1.2580446600914001	gate3_meta_Musical_Instruments_GRU4Rec_seed9.json	
+Musical_Instruments_SASRec_seed5	Musical_Instruments	SASRec	5		57439	24587	13	0.03893418214268084	2.1006128152211505	gate3_meta_Musical_Instruments_SASRec_seed5.json	
+Musical_Instruments_SASRec_seed6	Musical_Instruments	SASRec	6		57439	24587	14	0.037544988404405885	2.2056939164797464	gate3_meta_Musical_Instruments_SASRec_seed6.json	
+Musical_Instruments_SASRec_seed7	Musical_Instruments	SASRec	7		57439	24587	14	0.03713952862727258	2.182819402217865	gate3_meta_Musical_Instruments_SASRec_seed7.json	
+Musical_Instruments_SASRec_seed8	Musical_Instruments	SASRec	8		57439	24587	10	0.03798861002703602	1.7506282011667886	gate3_meta_Musical_Instruments_SASRec_seed8.json	
+Musical_Instruments_SASRec_seed9	Musical_Instruments	SASRec	9		57439	24587	12	0.03744207145107316	1.9760501503944397	gate3_meta_Musical_Instruments_SASRec_seed9.json	
+Video_Games_BERT4Rec_seed1	Video_Games	BERT4Rec	1		94762	25612	27	0.056815003335293685	4.434064066410064	gate3_meta_Video_Games_BERT4Rec_seed1.json	
+Video_Games_BERT4Rec_seed2	Video_Games	BERT4Rec	2		94762	25612	27	0.056893117370515486	4.415122139453888	gate3_meta_Video_Games_BERT4Rec_seed2.json	
+Video_Games_BERT4Rec_seed3	Video_Games	BERT4Rec	3		94762	25612	26	0.056150975917524854	4.348978133996328	gate3_meta_Video_Games_BERT4Rec_seed3.json	
+Video_Games_BERT4Rec_seed4	Video_Games	BERT4Rec	4		94762	25612	32	0.05575368856038366	5.053415930271148	gate3_meta_Video_Games_BERT4Rec_seed4.json	
+Video_Games_BERT4Rec_seed42	Video_Games	BERT4Rec	42		94762	25612	25	0.05664366265186095	4.161391460895539	gate3_meta_Video_Games_BERT4Rec_seed42.json	
+Video_Games_BERT4Rec_seed5	Video_Games	BERT4Rec	5		94762	25612	39	0.05567138908670921	5.939033917586008	gate3_meta_Video_Games_BERT4Rec_seed5.json	
+Video_Games_BERT4Rec_seed6	Video_Games	BERT4Rec	6		94762	25612	24	0.05390240830498101	4.047534195582072	gate3_meta_Video_Games_BERT4Rec_seed6.json	
+Video_Games_BERT4Rec_seed7	Video_Games	BERT4Rec	7		94762	25612	21	0.054717963392592855	3.7312403480211893	gate3_meta_Video_Games_BERT4Rec_seed7.json	
+Video_Games_BERT4Rec_seed8	Video_Games	BERT4Rec	8		94762	25612	34	0.05931209527845376	5.357569440205892	gate3_meta_Video_Games_BERT4Rec_seed8.json	
+Video_Games_BERT4Rec_seed9	Video_Games	BERT4Rec	9		94762	25612	24	0.05576672496024942	4.1142369667689005	gate3_meta_Video_Games_BERT4Rec_seed9.json	
+Video_Games_DAE_seed5	Video_Games	DAE	5		94762	25612	14	0.05472973364638638	2.2007415811220805	gate3_meta_Video_Games_DAE_seed5.json	
+Video_Games_DAE_seed6	Video_Games	DAE	6		94762	25612	15	0.05639582831475757	2.3037053108215333	gate3_meta_Video_Games_DAE_seed6.json	
+Video_Games_DAE_seed7	Video_Games	DAE	7		94762	25612	11	0.055081126910096	1.8820489247639973	gate3_meta_Video_Games_DAE_seed7.json	
+Video_Games_DAE_seed8	Video_Games	DAE	8		94762	25612	16	0.05620765972107618	2.4205624024073282	gate3_meta_Video_Games_DAE_seed8.json	
+Video_Games_DAE_seed9	Video_Games	DAE	9		94762	25612	14	0.055580805710255754	2.211757747332255	gate3_meta_Video_Games_DAE_seed9.json	
+Video_Games_GRU4Rec_seed5	Video_Games	GRU4Rec	5		94762	25612	18	0.06711903037985899	2.685461703936259	gate3_meta_Video_Games_GRU4Rec_seed5.json	
+Video_Games_GRU4Rec_seed6	Video_Games	GRU4Rec	6		94762	25612	13	0.06638138748443437	2.1215253988901774	gate3_meta_Video_Games_GRU4Rec_seed6.json	
+Video_Games_GRU4Rec_seed7	Video_Games	GRU4Rec	7		94762	25612	18	0.06463266801302235	2.6653757135073346	gate3_meta_Video_Games_GRU4Rec_seed7.json	
+Video_Games_GRU4Rec_seed8	Video_Games	GRU4Rec	8		94762	25612	18	0.0632882762883305	2.679321018854777	gate3_meta_Video_Games_GRU4Rec_seed8.json	
+Video_Games_GRU4Rec_seed9	Video_Games	GRU4Rec	9		94762	25612	19	0.06642098312044808	2.7882469336191815	gate3_meta_Video_Games_GRU4Rec_seed9.json	
+Video_Games_SASRec_seed5	Video_Games	SASRec	5		94762	25612	14	0.0689921407779733	3.5059576630592346	gate3_meta_Video_Games_SASRec_seed5.json	
+Video_Games_SASRec_seed6	Video_Games	SASRec	6		94762	25612	17	0.06797890069831444	4.034814635912578	gate3_meta_Video_Games_SASRec_seed6.json	
+Video_Games_SASRec_seed7	Video_Games	SASRec	7		94762	25612	12	0.06777768137644469	3.1409826715787252	gate3_meta_Video_Games_SASRec_seed7.json	
+Video_Games_SASRec_seed8	Video_Games	SASRec	8		94762	25612	12	0.06738882194654727	3.1696529626846313	gate3_meta_Video_Games_SASRec_seed8.json	
+Video_Games_SASRec_seed9	Video_Games	SASRec	9		94762	25612	19	0.06894823370420387	4.360506284236908	gate3_meta_Video_Games_SASRec_seed9.json	
+w6_ML-1M_GRU4Rec_ALL1	ML-1M	GRU4Rec	{'init': 1, 'order': 1, 'dropout': 1}		6040	3706	54	0.17760395362930056	1.7858999649683633	gate3_meta_w6_ML-1M_GRU4Rec_ALL1.json	
+w6_ML-1M_GRU4Rec_ALL2	ML-1M	GRU4Rec	{'init': 2, 'order': 2, 'dropout': 2}		6040	3706	83	0.18094129393631064	2.75259553194046	gate3_meta_w6_ML-1M_GRU4Rec_ALL2.json	
+w6_ML-1M_GRU4Rec_ALL3	ML-1M	GRU4Rec	{'init': 3, 'order': 3, 'dropout': 3}		6040	3706	87	0.18427353351760076	2.8491183121999106	gate3_meta_w6_ML-1M_GRU4Rec_ALL3.json	
+w6_ML-1M_GRU4Rec_BASE	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	99	0.18420751521723092	3.30331050157547	gate3_meta_w6_ML-1M_GRU4Rec_BASE.json	
+w6_ML-1M_GRU4Rec_BIT1	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	6040	3706	99	0.18420751521723092	3.2490347186724344	gate3_meta_w6_ML-1M_GRU4Rec_BIT1.json	
+w6_ML-1M_GRU4Rec_BIT2	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	6040	3706	99	0.18420751521723092	3.2532280524571737	gate3_meta_w6_ML-1M_GRU4Rec_BIT2.json	
+w6_ML-1M_GRU4Rec_BIT3	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	6040	3706	99	0.18420751521723092	3.2285251061121625	gate3_meta_w6_ML-1M_GRU4Rec_BIT3.json	
+w6_ML-1M_GRU4Rec_BITL1	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	6040	3706	99	0.18420751521723092	3.2719038208325704	gate3_meta_w6_ML-1M_GRU4Rec_BITL1.json	{'param': 'gru.weight_ih_l0', 'index': [90, 32], 'old': 0.11840026080608368, 'new': 0.11840026825666428}
+w6_ML-1M_GRU4Rec_BITL2	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	6040	3706	99	0.18420751521723092	3.2647918621699015	gate3_meta_w6_ML-1M_GRU4Rec_BITL2.json	{'param': 'gru.weight_ih_l0', 'index': [160, 16], 'old': -0.09011523425579071, 'new': -0.09011522680521011}
+w6_ML-1M_GRU4Rec_BITL3	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	6040	3706	99	0.18420751521723092	3.2656535267829896	gate3_meta_w6_ML-1M_GRU4Rec_BITL3.json	{'param': 'gru.weight_ih_l0', 'index': [155, 5], 'old': 0.10228279232978821, 'new': 0.1022827997803688}
+w6_ML-1M_GRU4Rec_DROPOUT1	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 1}		6040	3706	88	0.18480492365574705	2.885800556341807	gate3_meta_w6_ML-1M_GRU4Rec_DROPOUT1.json	
+w6_ML-1M_GRU4Rec_DROPOUT2	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 2}		6040	3706	83	0.18261338753480902	2.737590412298838	gate3_meta_w6_ML-1M_GRU4Rec_DROPOUT2.json	
+w6_ML-1M_GRU4Rec_DROPOUT3	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 3}		6040	3706	73	0.18084281912738479	2.4118680040041607	gate3_meta_w6_ML-1M_GRU4Rec_DROPOUT3.json	
+w6_ML-1M_GRU4Rec_HW1	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	99	0.18420751521723092	2.979827944437663	gate3_meta_w6_ML-1M_GRU4Rec_HW1.json	
+w6_ML-1M_GRU4Rec_HW2	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	99	0.18420751521723092	2.9809398849805198	gate3_meta_w6_ML-1M_GRU4Rec_HW2.json	
+w6_ML-1M_GRU4Rec_HW3	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	99	0.18420751521723092	2.9457356055577595	gate3_meta_w6_ML-1M_GRU4Rec_HW3.json	
+w6_ML-1M_GRU4Rec_INIT1	ML-1M	GRU4Rec	{'init': 1, 'order': 42, 'dropout': 42}		6040	3706	83	0.18097632310332146	2.730996759732564	gate3_meta_w6_ML-1M_GRU4Rec_INIT1.json	
+w6_ML-1M_GRU4Rec_INIT2	ML-1M	GRU4Rec	{'init': 2, 'order': 42, 'dropout': 42}		6040	3706	84	0.1848273644566974	2.7542307376861572	gate3_meta_w6_ML-1M_GRU4Rec_INIT2.json	
+w6_ML-1M_GRU4Rec_INIT3	ML-1M	GRU4Rec	{'init': 3, 'order': 42, 'dropout': 42}		6040	3706	104	0.18262027341694306	3.442113482952118	gate3_meta_w6_ML-1M_GRU4Rec_INIT3.json	
+w6_ML-1M_GRU4Rec_NULL	ML-1M	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	99	0.18420751521723092	3.2608071406682333	gate3_meta_w6_ML-1M_GRU4Rec_NULL.json	
+w6_ML-1M_GRU4Rec_ORDER1	ML-1M	GRU4Rec	{'init': 42, 'order': 1, 'dropout': 42}		6040	3706	72	0.18162879006489374	2.36616157690684	gate3_meta_w6_ML-1M_GRU4Rec_ORDER1.json	
+w6_ML-1M_GRU4Rec_ORDER2	ML-1M	GRU4Rec	{'init': 42, 'order': 2, 'dropout': 42}		6040	3706	70	0.1821888785037769	2.311027236779531	gate3_meta_w6_ML-1M_GRU4Rec_ORDER2.json	
+w6_ML-1M_GRU4Rec_ORDER3	ML-1M	GRU4Rec	{'init': 42, 'order': 3, 'dropout': 42}		6040	3706	67	0.18040703613102738	2.232088283697764	gate3_meta_w6_ML-1M_GRU4Rec_ORDER3.json	
+w6_ML-1M_SASRec_ALL1	ML-1M	SASRec	{'init': 1, 'order': 1, 'dropout': 1}		6040	3706	87	0.1931207895018338	5.256933983167013	gate3_meta_w6_ML-1M_SASRec_ALL1.json	
+w6_ML-1M_SASRec_ALL2	ML-1M	SASRec	{'init': 2, 'order': 2, 'dropout': 2}		6040	3706	125	0.19422200879277338	7.536038394769033	gate3_meta_w6_ML-1M_SASRec_ALL2.json	
+w6_ML-1M_SASRec_ALL3	ML-1M	SASRec	{'init': 3, 'order': 3, 'dropout': 3}		6040	3706	66	0.18870350409923986	3.97194189230601	gate3_meta_w6_ML-1M_SASRec_ALL3.json	
+w6_ML-1M_SASRec_BASE	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	98	0.19322582682477923	5.9185559550921125	gate3_meta_w6_ML-1M_SASRec_BASE.json	
+w6_ML-1M_SASRec_BIT1	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	6040	3706	98	0.19323969151316456	5.91897763411204	gate3_meta_w6_ML-1M_SASRec_BIT1.json	
+w6_ML-1M_SASRec_BIT2	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	6040	3706	98	0.19322582682477923	5.929081602891286	gate3_meta_w6_ML-1M_SASRec_BIT2.json	
+w6_ML-1M_SASRec_BIT3	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	6040	3706	98	0.19322582682477923	5.89525028069814	gate3_meta_w6_ML-1M_SASRec_BIT3.json	
+w6_ML-1M_SASRec_BITL1	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	6040	3706	98	0.19323969151316456	5.8481542865435285	gate3_meta_w6_ML-1M_SASRec_BITL1.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [90, 32], 'old': 0.14015606045722961, 'new': 0.1401560753583908}
+w6_ML-1M_SASRec_BITL2	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	6040	3706	98	0.19323969151316456	5.870759948094686	gate3_meta_w6_ML-1M_SASRec_BITL2.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [160, 16], 'old': -0.10099872946739197, 'new': -0.10099872201681137}
+w6_ML-1M_SASRec_BITL3	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	6040	3706	98	0.19323969151316456	5.85466589530309	gate3_meta_w6_ML-1M_SASRec_BITL3.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [155, 5], 'old': 0.11800636351108551, 'new': 0.11800637096166611}
+w6_ML-1M_SASRec_DROPOUT1	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 1}		6040	3706	91	0.19222160935108845	5.454295281569163	gate3_meta_w6_ML-1M_SASRec_DROPOUT1.json	
+w6_ML-1M_SASRec_DROPOUT2	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 2}		6040	3706	118	0.19546825720138286	7.102609141667684	gate3_meta_w6_ML-1M_SASRec_DROPOUT2.json	
+w6_ML-1M_SASRec_DROPOUT3	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 3}		6040	3706	82	0.19037879004728397	4.938383261362712	gate3_meta_w6_ML-1M_SASRec_DROPOUT3.json	
+w6_ML-1M_SASRec_HW1	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	98	0.19322582682477923	5.4179051399230955	gate3_meta_w6_ML-1M_SASRec_HW1.json	
+w6_ML-1M_SASRec_HW2	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	98	0.19322582682477923	5.440629581610362	gate3_meta_w6_ML-1M_SASRec_HW2.json	
+w6_ML-1M_SASRec_HW3	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	98	0.19322582682477923	5.387632346153259	gate3_meta_w6_ML-1M_SASRec_HW3.json	
+w6_ML-1M_SASRec_INIT1	ML-1M	SASRec	{'init': 1, 'order': 42, 'dropout': 42}		6040	3706	87	0.1931584079980627	5.222089652220408	gate3_meta_w6_ML-1M_SASRec_INIT1.json	
+w6_ML-1M_SASRec_INIT2	ML-1M	SASRec	{'init': 2, 'order': 42, 'dropout': 42}		6040	3706	98	0.19195285142605722	5.895937490463257	gate3_meta_w6_ML-1M_SASRec_INIT2.json	
+w6_ML-1M_SASRec_INIT3	ML-1M	SASRec	{'init': 3, 'order': 42, 'dropout': 42}		6040	3706	71	0.19285150564830805	4.2764161666234335	gate3_meta_w6_ML-1M_SASRec_INIT3.json	
+w6_ML-1M_SASRec_NULL	ML-1M	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		6040	3706	98	0.19322582682477923	5.865705406665802	gate3_meta_w6_ML-1M_SASRec_NULL.json	
+w6_ML-1M_SASRec_ORDER1	ML-1M	SASRec	{'init': 42, 'order': 1, 'dropout': 42}		6040	3706	70	0.19022531393749934	4.223855956395467	gate3_meta_w6_ML-1M_SASRec_ORDER1.json	
+w6_ML-1M_SASRec_ORDER2	ML-1M	SASRec	{'init': 42, 'order': 2, 'dropout': 42}		6040	3706	135	0.19665880832272095	8.13386728366216	gate3_meta_w6_ML-1M_SASRec_ORDER2.json	
+w6_ML-1M_SASRec_ORDER3	ML-1M	SASRec	{'init': 42, 'order': 3, 'dropout': 42}		6040	3706	77	0.19097112905103156	4.630715318520864	gate3_meta_w6_ML-1M_SASRec_ORDER3.json	
+w6_Video_Games_GRU4Rec_ALL1	Video_Games	GRU4Rec	{'init': 1, 'order': 1, 'dropout': 1}		94762	25612	13	0.06280512680360041	1.7694188634554544	gate3_meta_w6_Video_Games_GRU4Rec_ALL1.json	
+w6_Video_Games_GRU4Rec_ALL2	Video_Games	GRU4Rec	{'init': 2, 'order': 2, 'dropout': 2}		94762	25612	14	0.06469155623404745	1.959158718585968	gate3_meta_w6_Video_Games_GRU4Rec_ALL2.json	
+w6_Video_Games_GRU4Rec_ALL3	Video_Games	GRU4Rec	{'init': 3, 'order': 3, 'dropout': 3}		94762	25612	12	0.06520315679054298	1.6431879917780559	gate3_meta_w6_Video_Games_GRU4Rec_ALL3.json	
+w6_Video_Games_GRU4Rec_BASE	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	17	0.06389250515944452	2.783544957637787	gate3_meta_w6_Video_Games_GRU4Rec_BASE.json	
+w6_Video_Games_GRU4Rec_BIT1	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	94762	25612	17	0.06389250515944452	2.2326748450597127	gate3_meta_w6_Video_Games_GRU4Rec_BIT1.json	
+w6_Video_Games_GRU4Rec_BIT2	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	94762	25612	17	0.06389250515944452	2.2699299534161885	gate3_meta_w6_Video_Games_GRU4Rec_BIT2.json	
+w6_Video_Games_GRU4Rec_BIT3	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	94762	25612	17	0.06389250515944452	2.2411903659502665	gate3_meta_w6_Video_Games_GRU4Rec_BIT3.json	
+w6_Video_Games_GRU4Rec_BITL1	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	94762	25612	17	0.06389250515944452	2.256655979156494	gate3_meta_w6_Video_Games_GRU4Rec_BITL1.json	{'param': 'gru.weight_ih_l0', 'index': [90, 32], 'old': -0.04466600716114044, 'new': -0.04466600343585014}
+w6_Video_Games_GRU4Rec_BITL2	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	94762	25612	17	0.06389250515944452	2.2512182076772054	gate3_meta_w6_Video_Games_GRU4Rec_BITL2.json	{'param': 'gru.weight_ih_l0', 'index': [160, 16], 'old': 0.10150325298309326, 'new': 0.10150326043367386}
+w6_Video_Games_GRU4Rec_BITL3	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	94762	25612	17	0.06389250515944452	2.2589821537335713	gate3_meta_w6_Video_Games_GRU4Rec_BITL3.json	{'param': 'gru.weight_ih_l0', 'index': [155, 5], 'old': 0.08284436166286469, 'new': 0.08284436911344528}
+w6_Video_Games_GRU4Rec_DROPOUT1	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 1}		94762	25612	17	0.0660210174296692	2.2396363774935404	gate3_meta_w6_Video_Games_GRU4Rec_DROPOUT1.json	
+w6_Video_Games_GRU4Rec_DROPOUT2	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 2}		94762	25612	13	0.06591706539111641	1.8085969924926757	gate3_meta_w6_Video_Games_GRU4Rec_DROPOUT2.json	
+w6_Video_Games_GRU4Rec_DROPOUT3	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 3}		94762	25612	17	0.06630573777884666	2.300779143969218	gate3_meta_w6_Video_Games_GRU4Rec_DROPOUT3.json	
+w6_Video_Games_GRU4Rec_HW1	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	17	0.06389250515944452	2.066088652610779	gate3_meta_w6_Video_Games_GRU4Rec_HW1.json	
+w6_Video_Games_GRU4Rec_HW2	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	17	0.06389250515944452	2.105079138278961	gate3_meta_w6_Video_Games_GRU4Rec_HW2.json	
+w6_Video_Games_GRU4Rec_HW3	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	17	0.06389250515944452	2.071870736281077	gate3_meta_w6_Video_Games_GRU4Rec_HW3.json	
+w6_Video_Games_GRU4Rec_INIT1	Video_Games	GRU4Rec	{'init': 1, 'order': 42, 'dropout': 42}		94762	25612	13	0.0651948391543853	1.7561335841814676	gate3_meta_w6_Video_Games_GRU4Rec_INIT1.json	
+w6_Video_Games_GRU4Rec_INIT2	Video_Games	GRU4Rec	{'init': 2, 'order': 42, 'dropout': 42}		94762	25612	14	0.06502896943858352	1.862547787030538	gate3_meta_w6_Video_Games_GRU4Rec_INIT2.json	
+w6_Video_Games_GRU4Rec_INIT3	Video_Games	GRU4Rec	{'init': 3, 'order': 42, 'dropout': 42}		94762	25612	17	0.06346999261656863	2.27519318262736	gate3_meta_w6_Video_Games_GRU4Rec_INIT3.json	
+w6_Video_Games_GRU4Rec_NULL	Video_Games	GRU4Rec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	17	0.06389250515944452	2.2545917789141336	gate3_meta_w6_Video_Games_GRU4Rec_NULL.json	
+w6_Video_Games_GRU4Rec_ORDER1	Video_Games	GRU4Rec	{'init': 42, 'order': 1, 'dropout': 42}		94762	25612	16	0.06711101966733002	2.1221015055974326	gate3_meta_w6_Video_Games_GRU4Rec_ORDER1.json	
+w6_Video_Games_GRU4Rec_ORDER2	Video_Games	GRU4Rec	{'init': 42, 'order': 2, 'dropout': 42}		94762	25612	14	0.0635089945505013	1.8716987689336142	gate3_meta_w6_Video_Games_GRU4Rec_ORDER2.json	
+w6_Video_Games_GRU4Rec_ORDER3	Video_Games	GRU4Rec	{'init': 42, 'order': 3, 'dropout': 42}		94762	25612	12	0.06454276561656964	1.659816308816274	gate3_meta_w6_Video_Games_GRU4Rec_ORDER3.json	
+w6_Video_Games_SASRec_ALL1	Video_Games	SASRec	{'init': 1, 'order': 1, 'dropout': 1}		94762	25612	18	0.06869302601227548	3.565050462881724	gate3_meta_w6_Video_Games_SASRec_ALL1.json	
+w6_Video_Games_SASRec_ALL2	Video_Games	SASRec	{'init': 2, 'order': 2, 'dropout': 2}		94762	25612	14	0.06765281153121971	2.8742292245229084	gate3_meta_w6_Video_Games_SASRec_ALL2.json	
+w6_Video_Games_SASRec_ALL3	Video_Games	SASRec	{'init': 3, 'order': 3, 'dropout': 3}		94762	25612	13	0.06844867679037256	2.647692334651947	gate3_meta_w6_Video_Games_SASRec_ALL3.json	
+w6_Video_Games_SASRec_BASE	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	13	0.06939639140627371	3.61324569384257	gate3_meta_w6_Video_Games_SASRec_BASE.json	
+w6_Video_Games_SASRec_BIT1	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	94762	25612	13	0.06939639140627371	2.6399380922317506	gate3_meta_w6_Video_Games_SASRec_BIT1.json	
+w6_Video_Games_SASRec_BIT2	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	94762	25612	13	0.06939639140627371	2.6227629741032916	gate3_meta_w6_Video_Games_SASRec_BIT2.json	
+w6_Video_Games_SASRec_BIT3	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	94762	25612	13	0.06939639140627371	2.6617916067441305	gate3_meta_w6_Video_Games_SASRec_BIT3.json	
+w6_Video_Games_SASRec_BITL1	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	1.0	94762	25612	13	0.06939639140627371	2.674078818162282	gate3_meta_w6_Video_Games_SASRec_BITL1.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [90, 32], 'old': 0.00389136397279799, 'new': 0.0038913642056286335}
+w6_Video_Games_SASRec_BITL2	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	2.0	94762	25612	13	0.06939639140627371	2.664716958999634	gate3_meta_w6_Video_Games_SASRec_BITL2.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [160, 16], 'old': -0.030323835089802742, 'new': -0.030323833227157593}
+w6_Video_Games_SASRec_BITL3	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}	3.0	94762	25612	13	0.06939639140627371	2.6672983209292096	gate3_meta_w6_Video_Games_SASRec_BITL3.json	{'param': 'encoder.layers.0.self_attn.in_proj_weight', 'index': [155, 5], 'old': 0.07204180955886841, 'new': 0.072041817009449}
+w6_Video_Games_SASRec_DROPOUT1	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 1}		94762	25612	12	0.06946626617170114	2.4522034406661986	gate3_meta_w6_Video_Games_SASRec_DROPOUT1.json	
+w6_Video_Games_SASRec_DROPOUT2	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 2}		94762	25612	12	0.06846961907736776	2.444338834285736	gate3_meta_w6_Video_Games_SASRec_DROPOUT2.json	
+w6_Video_Games_SASRec_DROPOUT3	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 3}		94762	25612	17	0.06893648900575235	3.396764302253723	gate3_meta_w6_Video_Games_SASRec_DROPOUT3.json	
+w6_Video_Games_SASRec_HW1	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	13	0.06939639140627371	2.4167291204134624	gate3_meta_w6_Video_Games_SASRec_HW1.json	
+w6_Video_Games_SASRec_HW2	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	13	0.06939639140627371	2.4554670810699464	gate3_meta_w6_Video_Games_SASRec_HW2.json	
+w6_Video_Games_SASRec_HW3	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	13	0.06939639140627371	2.408010113239288	gate3_meta_w6_Video_Games_SASRec_HW3.json	
+w6_Video_Games_SASRec_INIT1	Video_Games	SASRec	{'init': 1, 'order': 42, 'dropout': 42}		94762	25612	13	0.06963539203953599	2.644291905562083	gate3_meta_w6_Video_Games_SASRec_INIT1.json	
+w6_Video_Games_SASRec_INIT2	Video_Games	SASRec	{'init': 2, 'order': 42, 'dropout': 42}		94762	25612	13	0.06912521066870235	2.639531433582306	gate3_meta_w6_Video_Games_SASRec_INIT2.json	
+w6_Video_Games_SASRec_INIT3	Video_Games	SASRec	{'init': 3, 'order': 42, 'dropout': 42}		94762	25612	13	0.06887348012968483	2.643310801188151	gate3_meta_w6_Video_Games_SASRec_INIT3.json	
+w6_Video_Games_SASRec_NULL	Video_Games	SASRec	{'init': 42, 'order': 42, 'dropout': 42}		94762	25612	13	0.06939639140627371	2.6432793339093528	gate3_meta_w6_Video_Games_SASRec_NULL.json	
+w6_Video_Games_SASRec_ORDER1	Video_Games	SASRec	{'init': 42, 'order': 1, 'dropout': 42}		94762	25612	12	0.06925965940426904	2.457042634487152	gate3_meta_w6_Video_Games_SASRec_ORDER1.json	
+w6_Video_Games_SASRec_ORDER2	Video_Games	SASRec	{'init': 42, 'order': 2, 'dropout': 42}		94762	25612	18	0.06867645488433267	3.559468642870585	gate3_meta_w6_Video_Games_SASRec_ORDER2.json	
+w6_Video_Games_SASRec_ORDER3	Video_Games	SASRec	{'init': 42, 'order': 3, 'dropout': 42}		94762	25612	13	0.06772927829253572	2.6584107677141824	gate3_meta_w6_Video_Games_SASRec_ORDER3.json	
