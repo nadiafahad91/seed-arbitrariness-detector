@@ -1,0 +1,84 @@
+{
+ "C1_min_wins_over_subsets": {
+  "MC5": 20,
+  "L": 20,
+  "P2": 20
+ },
+ "C1_pass": true,
+ "subset_median_gain_min_med_max": {
+  "MC5": [
+   0.0816,
+   0.0847,
+   0.0893
+  ],
+  "L": [
+   0.0377,
+   0.0406,
+   0.045
+  ],
+  "P2": [
+   0.0491,
+   0.0546,
+   0.0599
+  ]
+ },
+ "subset_median_rho_H_min_max": [
+  0.774,
+  0.7806
+ ],
+ "published_subset_check": {
+  "med_rho_H": 0.7758
+ },
+ "C2_set1": {
+  "MC5": {
+   "wins": 20,
+   "ci_above_0": 20
+  },
+  "L": {
+   "wins": 20,
+   "ci_above_0": 20
+  },
+  "P2": {
+   "wins": 20,
+   "ci_above_0": 19
+  }
+ },
+ "C3_set1": {
+  "HT_wins_over_MC5": 20,
+  "ci_above_0": 18
+ },
+ "medians_set1": {
+  "H": 0.7586,
+  "HT": 0.7401,
+  "L": 0.7189,
+  "MC5": 0.6684,
+  "P2": 0.6978
+ },
+ "C2_set2": {
+  "MC5": {
+   "wins": 20,
+   "ci_above_0": 20
+  },
+  "L": {
+   "wins": 20,
+   "ci_above_0": 20
+  },
+  "P2": {
+   "wins": 20,
+   "ci_above_0": 19
+  }
+ },
+ "C3_set2": {
+  "HT_wins_over_MC5": 19,
+  "ci_above_0": 19
+ },
+ "medians_set2": {
+  "H": 0.7628,
+  "HT": 0.7426,
+  "L": 0.7155,
+  "MC5": 0.6761,
+  "P2": 0.697
+ },
+ "C2_pass": true,
+ "C3_pass": true
+}
